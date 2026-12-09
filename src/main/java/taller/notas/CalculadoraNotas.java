@@ -13,6 +13,7 @@ public class CalculadoraNotas {
     public static final double NOTA_MAXIMA = 10.0;
     public static final double NOTA_APROBACION = 7.0;
     public static final double NOTA_SUPLETORIO = 5.0;
+    public static final double NOTA_EXCELENTE = 9.0;
 
     /** Calcula el promedio simple de las dos notas, redondeado a 2 decimales. */
     public double calcularPromedio(Estudiante e) {
@@ -28,6 +29,8 @@ public class CalculadoraNotas {
         if (promedio >= NOTA_APROBACION) {
             return "APROBADO";
         } else if (promedio >= NOTA_SUPLETORIO) {
+            return "SUPLETORIO";
+        } else if (promedio == NOTA_EXCELENTE) {
             return "SUPLETORIO";
         } else {
             return "REPROBADO";
